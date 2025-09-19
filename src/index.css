@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.red-rose-font {
+    font-family: "Red Rose", serif;
+}
+
+.plus-jakarta-font {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
